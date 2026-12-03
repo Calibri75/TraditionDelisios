@@ -2,211 +2,222 @@
 <html lang="ru">
 
 <head>
-    <meta charset="utf-8">
-    <link rel="stylesheet" type="text/css" href="main.css">
-    <title>Главная</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Традиционные блюда</title>
+    <script src="https://cdn.tailwindcss.com"></script>
 </head>
 
-<body>
+<body class="bg-white text-black">
 
-    <header class="header">
-        <div class="logo">
-            Традиционные блюда
-        </div>
+    <header class="">
+        <nav class="w-[95%] mx-auto pt-2 flex flex-wrap items-center">
+            
+            <input type="checkbox" id="menu-toggle" class="hidden peer">
 
-        <nav class="menu">
-            <div class="page page-active">
-                <a href="main.html">Главная</a>
+            <label for="menu-toggle" class="md:hidden cursor-pointer px-4 py-2 border rounded order-2">
+                ☰
+            </label>
+
+            <div class="bg-blue-500 text-white rounded-bl py-2 px-4 mr-2 md:mr-0 flex-1 md:flex-none md:w-full md:order-2 order-1">
+                Традиционные блюда
             </div>
 
-            <div class="page">
-                <a href="table.html">Таблица</a>
-            </div>
-
-            <div class="page">
-                <a href="#">Меню</a>
+            <div class="hidden peer-checked:flex flex-col w-full pt-2 md:flex md:flex-row md:pt-0 md:order-1 order-2">
+                <a href="main.html" class="bg-blue-500 text-white md:rounded-t px-4 py-2">
+                    Главная
+                </a>
+                <a href="table.html" class="px-4 py-2">
+                    Таблица
+                </a>
+                <a href="#" class="px-4 py-2">
+                    Меню
+                </a>
             </div>
         </nav>
+
     </header>
 
-    <main>
-        <div class="content">
-            <div class="image image-1">
-                <img src="img/Китай.jpg" alt="Утка">
+    <main class="w-[80%] mx-auto px-4 my-3">
+
+        <!-- Галерея -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-1 mb-6">
+
+            <div class="grid grid-cols-1 lg:grid-rows-2 gap-1">
+                <div class="">
+                    <img src="img/Китай.jpg" alt="Утка" class="w-full h-full object-cover">
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-1">
+                    <div class="">
+                        <img src="img/Франция.jpg" alt="Круассан, Франция" class="w-full h-full object-cover">
+                    </div>
+                    <div class="">
+                        <img src="img/Индия.jpg" alt="Дал, Индия" class="w-full h-full object-cover">
+                    </div>
+                </div>
             </div>
 
-            <div class="image image-2">
-                <img src="img/Франция.jpg" alt="Круассан, Франция">
+            <div class="">
+                <img src="img/Япония.jpg" alt="Япония" class="w-full h-full object-cover">
             </div>
 
-            <div class="image image-3">
-                <img src="img/Индия.jpg" alt="Дал, Индия">
-            </div>
-
-            <div class="image image-4">
-                <img src="img/Япония.jpg" alt="Япония">
-            </div>
         </div>
 
-        <div class="info-container">
-            <div class="cards-container">
-                <div class="card-description">
-                    <div class="card-image">
-                        <img src="img/Китай.jpg" alt="Утка по-пекински крупным планом">
-                    </div>
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
 
-                    <p>Факты о пекинской утке</p>
+            <!-- Левая часть -->
+            <div class="lg:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-4">
+
+                <!-- Карточка 1 -->
+                <div class="border border-amber-200 rounded-2xl p-4 flex flex-col justify-between">
+                    <div>
+                        <h2 class="font-bold text-center mb-2">Факты о пекинской утке</h2>
+                        <p class="text-justify text-xs mb-3">
+                            Пекинская утка — знаменитое китайское блюдо с хрустящей корочкой и нежным мясом. Его
+                            подают с тонкими блинчиками, соусом хосин и свежим луком.
+                        </p>
+                        <div class="bg-amber-200 md:h-[95px] rounded-2xl overflow-hidden mb-3">
+                            <img src="img/Китай.jpg" alt="Утка по-пекински крупным планом"
+                                class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                    <a href="#"
+                        class="self-end bg-blue-500 text-white text-xs px-3 py-1 rounded-lg border border-black">
+                        Подробнее»
+                    </a>
                 </div>
 
-                <div class="card-description">
-                    <div class="card-image">
-                        <img src="img/Франция.jpg" alt="Круассан на фоне Эйфелевой башни">
+                <!-- Карточка 2 -->
+                <div class="border border-cyan-300 rounded-2xl p-4 flex flex-col justify-between">
+                    <div>
+                        <div class="bg-cyan-300 md:h-[95px] rounded-2xl overflow-hidden mb-3">
+                            <img src="img/Франция.jpg" alt="Круассан на фоне Эйфелевой башни"
+                                class="w-full h-full object-cover">
+                        </div>
+                        <h2 class="font-bold text-center mb-2">Французский круассан</h2>
+                        <p class="text-justify text-xs mb-3">
+                            Символ французской выпечки — хрустящий слоеный круассан с воздушной текстурой. Идеально
+                            сочетается с утренним кофе.
+                        </p>
                     </div>
-
-                    <p>Французский круассан</p>
+                    <a href="#"
+                        class="self-end md:self-start bg-blue-500 text-white text-xs px-3 py-1 rounded-lg border border-black">
+                        Подробнее»
+                    </a>
                 </div>
 
-                <div class="card-description">
-                    <div class="card-image">
-                        <img src="img/Индия.jpg" alt="Индийский дал из чечевицы">
+                <!-- Карточка 3 -->
+                <div class="border border-pink-300 rounded-2xl p-4 flex flex-col justify-between">
+                    <div>
+                        <h2 class="font-bold text-center mb-2">Индийский дал</h2>
+                        <p class="text-justify text-xs mb-3">
+                            Традиционное индийское блюдо из чечевицы с ароматными пряностями, куркумой и зирой.
+                            Отличное согревающее блюдо.
+                        </p>
+                        <div class="bg-pink-300 md:h-[95px] rounded-2xl overflow-hidden mb-3">
+                            <img src="img/Индия.jpg" alt="Индийский дал из чечевицы" class="w-full h-full object-cover">
+                        </div>
                     </div>
-
-                    <p>Индийский дал</p>
+                    <a href="#"
+                        class="self-end bg-blue-500 text-white text-xs px-3 py-1 rounded-lg border border-black">
+                        Подробнее»
+                    </a>
                 </div>
 
-                <div class="card-description">
-                    <div class="card-image">
-                        <img src="img/Япония.jpg" alt="Японские суши">
+                <!-- Карточка 4 -->
+                <div class="border border-sky-200 rounded-2xl p-4 flex flex-col justify-between">
+                    <div>
+                        <div class="bg-sky-200 md:h-[95px] rounded-2xl overflow-hidden mb-3">
+                            <img src="img/Япония.jpg" alt="Японские суши" class="w-full h-full object-cover">
+                        </div>
+                        <h2 class="font-bold text-center mb-2">Японские суши</h2>
+                        <p class="text-justify text-xs mb-3">
+                            Классика японской кухни на основе специального риса, свежей рыбы и морепродуктов,
+                            подается с соевым соусом и васаби.
+                        </p>
                     </div>
-
-                    <p>Японские суши</p>
+                    <a href="#"
+                        class="self-end md:self-start bg-blue-500 text-white text-xs px-3 py-1 rounded-lg border border-black">
+                        Подробнее»
+                    </a>
                 </div>
+
             </div>
 
-            <div class="main-container">
-                <div class="main-cards-container">
-                    <div class="card-description">
-                        <div class="card-image">
-                            <img src="img/Италия.jpg" alt="Итальянская пицца">
-                        </div>
+            <!-- Правая часть -->
+            <div class="lg:border-l lg:border-amber-800 lg:pl-4 flex flex-col justify-between gap-4">
 
-                        <p>Итальянская пицца</p>
+                <!-- Карточка 1 -->
+                <div class="flex md:flex-row flex-col items-center gap-3">
+                    <div class="w-1/2 flex flex-col order-2 md:order-1">
+                        <h3 class="font-bold text-center md:text-right text-sm mb-1">Испанская паэлья</h3>
+                        <p class="text-center md:text-justify text-xs mb-2">Знаменитое блюдо из вареного риса с
+                            шафраном и морепродуктами.</p>
+                        <a href="#" class="text-right text-xs text-amber-800 underline">
+                            Подробнее»
+                        </a>
                     </div>
-
-                    <div class="card-description">
-                        <div class="card-image">
-                            <img src="img/carbonara.jpg" alt="Паста карбонара">
-                        </div>
-
-                        <p>Итальянская паста</p>
-                    </div>
-
-                    <div class="card-description">
-                        <div class="card-image">
-                            <img src="img/french-onion-soup.jpg" alt="Французский луковый суп">
-                        </div>
-
-                        <p>Луковый суп</p>
-                    </div>
-
-                    <div class="card-description">
-                        <div class="card-image">
-                            <img src="img/ramen.jpg" alt="Японский рамен">
-                        </div>
-
-                        <p>Японский рамен</p>
-                    </div>
-
-                    <div class="card-description">
-                        <div class="card-image">
-                            <img src="img/dim-sum.jpg" alt="Китайские димсамы">
-                        </div>
-
-                        <p>Китайские димсамы</p>
-                    </div>
-
-                    <div class="card-description">
-                        <div class="card-image">
-                            <img src="img/chicken-tikka-masala.jpg" alt="Курица тикка масала">
-                        </div>
-
-                        <p>Индийская курица</p>
+                    <div class="w-1/2 h-[115px] rounded-lg overflow-hidden order-1 md:order-2">
+                        <img src="img/paella.jpg" alt="Испанская паэлья" class="w-full h-full object-cover">
                     </div>
                 </div>
 
-                <div class="content-container">
-                    <h2>Пицца — традиционное итальянское блюдо</h2>
-
-                    <div class="description-container">
-                        <div class="description-text-start">
-                            Пицца появилась в Неаполе и стала одним из
-                            самых известных блюд итальянской кухни.
-                            Классическую пиццу готовят на тонком тесте
-                            с томатным соусом и сыром.
-                        </div>
-
-                        <div class="description-text-end">
-                            Сегодня пиццу готовят с разными начинками:
-                            овощами, мясом, грибами и морепродуктами.
-                            Её любят во многих странах, сохраняя
-                            итальянскую традицию выпекания теста.
-                            <div class="button">
-                                <a href="#">Подробнее»</a>
-                            </div>
-                        </div>
-
-                        <div class="description-img">
-                            <img src="img/Италия.jpg" alt="Итальянская пицца">
-                        </div>
+                <!-- Карточка 2 -->
+                <div class="flex md:flex-row flex-col items-center gap-3">
+                    <div class="w-1/2 flex flex-col order-2 md:order-1">
+                        <h3 class="font-bold text-center md:text-right text-sm mb-1">Мексиканские тако</h3>
+                        <p class="text-center md:text-justify text-xs mb-2">Традиционная лепешка с сочной начинкой
+                            из мяса и овощей.</p>
+                        <a href="#" class="text-right text-xs text-amber-800 underline">
+                            Подробнее»
+                        </a>
+                    </div>
+                    <div class="w-1/2 h-[115px] rounded-lg overflow-hidden order-1 md:order-2">
+                        <img src="img/tacos.jpg" alt="Мексиканские тако" class="w-full h-full object-cover">
                     </div>
                 </div>
+
+                <!-- Карточка 3 -->
+                <div class="flex md:flex-row flex-col items-center gap-3">
+                    <div class="w-1/2 flex flex-col order-2 md:order-1">
+                        <h3 class="font-bold text-center md:text-right text-sm mb-1">Греческая мусака</h3>
+                        <p class="text-center md:text-justify text-xs mb-2">Запеканка из баклажанов, фарша и соуса
+                            бешамель.</p>
+                        <a href="#" class="text-right text-xs text-amber-800 underline">
+                            Подробнее»
+                        </a>
+                    </div>
+                    <div class="w-1/2 h-[115px] rounded-lg overflow-hidden order-1 md:order-2">
+                        <img src="img/moussaka.jpg" alt="Греческая мусака" class="w-full h-full object-cover">
+                    </div>
+                </div>
+
+                <!-- Карточка 4 -->
+                <div class="flex md:flex-row flex-col items-center gap-3">
+                    <div class="w-1/2 flex flex-col order-2 md:order-1">
+                        <h3 class="font-bold text-center md:text-right text-sm mb-1">Турецкая пахлава</h3>
+                        <p class="text-center md:text-justify text-xs mb-2">Традиционный восточный десерт из
+                            слоеного теста с орехами.</p>
+                        <a href="#" class="text-right text-xs text-amber-800 underline">
+                            Подробнее»
+                        </a>
+                    </div>
+                    <div class="w-1/2 h-[115px] rounded-lg overflow-hidden order-1 md:order-2">
+                        <img src="img/baklava.jpg" alt="Турецкая пахлава" class="w-full h-full object-cover">
+                    </div>
+                </div>
+
             </div>
 
-            <div class="cards-container">
-                <div class="card-description">
-                    <div class="card-image">
-                        <img src="img/paella.jpg" alt="Испанская паэлья">
-                    </div>
-
-                    <p>Испанская паэлья</p>
-                </div>
-
-                <div class="card-description">
-                    <div class="card-image">
-                        <img src="img/tacos.jpg" alt="Мексиканские тако">
-                    </div>
-
-                    <p>Мексиканские тако</p>
-                </div>
-
-                <div class="card-description">
-                    <div class="card-image">
-                        <img src="img/moussaka.jpg" alt="Греческая мусака">
-                    </div>
-
-                    <p>Греческая мусака</p>
-                </div>
-
-                <div class="card-description">
-                    <div class="card-image">
-                        <img src="img/baklava.jpg" alt="Турецкая пахлава">
-                    </div>
-
-                    <p>Турецкая пахлава</p>
-                </div>
-            </div>
         </div>
+
     </main>
 
-    <footer>
-        <p>
-            Автор: Залуцкий Владислав Андреевич
-        </p>
-
-        <p>
-            Группа: Б9124-09.03.04
-        </p>
+    <footer class="w-[80%] mx-auto px-4 py-6 mt-8 border-t text-sm">
+        <p>Автор: Залуцкий Владислав Андреевич</p>
+        <p>Группа: Б9124-09.03.04</p>
     </footer>
+
 </body>
 
 </html>
